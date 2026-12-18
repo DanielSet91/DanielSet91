@@ -120,7 +120,7 @@ AI
 
 ## 📫 Connect With Me
 
-**LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)  
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/daniel-set/) 
 **Email:** [danielset.dev@gmail.com](mailto:danielset.dev@gmail.com)
 
 ---
