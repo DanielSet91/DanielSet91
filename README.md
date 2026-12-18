@@ -1,56 +1,128 @@
-Hi, I'm Daniel 👋
+# Hi, I'm Daniel 👋
 
-Full-Stack Software Engineer working across frontend, backend, cloud infrastructure and AI-enabled applications.
+### Full-Stack Software Engineer
 
-I build production systems using TypeScript, Python, React, Node.js and PostgreSQL, with hands-on experience designing modular architectures, integrating distributed services and deploying applications on AWS.
+I build production systems across **frontend, backend, cloud infrastructure, and AI-enabled applications**.
 
-Currently working as a Full-Stack Developer at Deloitte.
+My main stack is **TypeScript, Python, React, Node.js, and PostgreSQL**, with hands-on experience in modular architecture, distributed services, authentication, AWS infrastructure, CI/CD, and AI integrations.
 
-🚀 What I work on
+Currently working as a **Full-Stack Developer at Deloitte**.
 
-Full-stack architecture and end-to-end product development
+---
 
-React / TypeScript frontend applications
+## 👨‍💻 What I Work On
 
-Node.js, NestJS, FastAPI and Python backend services
+- ⚛️ Building modern **React / TypeScript** applications
+- ⚙️ Developing backend services with **Node.js, NestJS, FastAPI, and Python**
+- 🗄️ Designing APIs and data models around **PostgreSQL, Redis, and other data stores**
+- ☁️ Building and deploying infrastructure on **AWS**
+- 🏗️ Managing infrastructure with **AWS CDK / CloudFormation**
+- 🔐 Implementing **authentication, authorization, RBAC, OAuth 2.0, OIDC, and JWT**
+- 🔄 Designing **service-to-service integrations**, APIs, and modular architectures
+- 🤖 Building AI-enabled workflows using **LangGraph, RAG, and LLM integrations**
 
-PostgreSQL and distributed data systems
+---
 
-AWS infrastructure, Docker, CI/CD and Infrastructure as Code
+## 🛠️ Tech Stack
 
-Authentication, authorization and service-to-service integrations
+### 💻 Languages
 
-AI-powered applications using LangGraph, RAG and LLM integrations
+`Python` · `TypeScript` · `JavaScript` · `SQL` · `HTML` · `CSS`
 
-🛠 Tech Stack
+### ⚛️ Frontend
 
-Languages
-Python · TypeScript · JavaScript · SQL
+`React` · `React Native` · `Redux` · `TanStack Query` · `TanStack Router` · `shadcn/ui` · `MUI`
 
+### ⚙️ Backend
+
+`Node.js` · `NestJS` · `FastAPI` · `Flask` · `Pydantic` · `SQLAlchemy`
+
+### 💾 Data
+
+`PostgreSQL` · `Redis` · `MongoDB` · `DynamoDB` · `Cosmos DB` · `Firebase` · `Supabase`
+
+### ☁️ Cloud & DevOps
+
+`AWS` · `Azure` · `Docker` · `GitHub Actions` · `CI/CD` · `Infrastructure as Code`
+
+**AWS Services:**  
+`ECS` · `ECR` · `Lambda` · `S3` · `CloudFront` · `API Gateway` · `IAM` · `Route 53` · `ACM` · `Amplify`
+
+**Infrastructure:**  
+`AWS CDK` · `CloudFormation`
+
+### 🏗️ Architecture & Integration
+
+`REST APIs` · `WebSockets` · `Modular Architecture` · `Monorepos` · `Service-to-Service Communication`
+
+### 🔐 Authentication & Authorization
+
+`SSO` · `OAuth 2.0` · `OIDC` · `JWT` · `RBAC`
+
+### 🤖 AI
+
+`LangChain` · `LangGraph` · `LiteLLM` · `RAG` · `LLM Integration`
+
+### 🧪 Testing & Observability
+
+`Pytest` · `Jest` · `Sentry` · `CloudWatch` · `Datadog` · `Grafana`
+
+### 🔧 Tools
+
+`Git` · `Jira` · `Figma`
+
+---
+
+## 🧠 Engineering Interests
+
+I'm particularly interested in problems where:
+
+### **Full-Stack Development × Backend Architecture × Cloud Infrastructure × AI**
+
+come together.
+
+I enjoy working beyond the individual feature — thinking about:
+
+`Architecture` · `Maintainability` · `Scalability` · `Security` · `Deployment` · `Developer Experience`
+
+---
+
+## 🚀 Areas of Experience
+
+```text
 Frontend
-React · React Native · Redux · TanStack Query · TanStack Router · MUI · shadcn/ui
+├── React / TypeScript applications
+├── State & server-state management
+├── Modular frontend architecture
+└── Monorepos
 
 Backend
-Node.js · NestJS · FastAPI · Flask · SQLAlchemy · Pydantic
+├── REST APIs
+├── WebSockets
+├── Service-to-service communication
+├── Authentication & authorization
+└── Distributed application integrations
 
-Data
-PostgreSQL · Redis · MongoDB · DynamoDB · Supabase
-
-Cloud & DevOps
-AWS · CDK · CloudFormation · Docker · GitHub Actions · CI/CD · IaC
-
-Architecture & Integration
-REST APIs · WebSockets · JWT · OAuth 2.0 · OIDC · RBAC · Modular Architecture · Monorepos
+Infrastructure
+├── AWS
+├── Docker
+├── CI/CD
+└── Infrastructure as Code
 
 AI
-LangChain · LangGraph · LiteLLM · RAG · LLM Integration
+├── LLM integrations
+├── RAG
+├── LangGraph workflows
+└── AI-powered product features
+```
 
-🔨 What I enjoy building
+---
 
-I'm particularly interested in problems where application architecture, backend systems, cloud infrastructure and AI intersect.
+## 📫 Connect With Me
 
-I enjoy taking features beyond implementation — thinking about architecture, maintainability, deployment, scalability and how different parts of a system interact.
+**LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)  
+**Email:** [danielset.dev@gmail.com](mailto:danielset.dev@gmail.com)
 
-📫 Connect with me
+---
 
-LinkedIn · Email
+> Building systems that are not only functional, but maintainable, deployable, and designed to evolve.
